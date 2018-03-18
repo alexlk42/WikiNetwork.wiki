@@ -13,4 +13,6 @@ https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/setting-up-nod
 >I then jumped back to the section about 'Creating a Public HTTP Endpoint' in this link to create the index.js file and get it up and running on Port 3000(and make port 3000 available). I also followed the steps to let the server continue to run while I logged out of the SSH client(I set up an alert to notify me if I surpass the free tier allowance and if AWS will start billing me lol, hopefully the threshold is pretty large until we would get billed):
 https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171
 
->Hopefully this helps to explore AWS as an option and we can take this a little further to try and get a web page interact with the node js server. 
+>Hopefully this helps to explore AWS as an option and we can take this a little further to try and get a web page interact with the node js server.
+
+I also started to follow the next part (https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-2-5fbdea95f8a1) of the AWS tutorial and linked port 80 to 3000 so our URL is more user friendly. Our prototype now lives at http://ec2-18-218-121-74.us-east-2.compute.amazonaws.com
