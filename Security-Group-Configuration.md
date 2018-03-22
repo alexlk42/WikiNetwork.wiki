@@ -1,4 +1,4 @@
-**Note:** This is a summarization of the information in https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171
+**Note:** This is a summarization of the information in https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171. As we iteration on our deployment process, this will become less true.
 
 *We will update this document as we iterate on our deployment process to reflect that chosen process.*
 
