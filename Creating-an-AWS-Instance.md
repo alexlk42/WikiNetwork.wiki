@@ -13,6 +13,5 @@ We will use an AWS EC2 instance to host our application. This page details the p
 6. Choose default storage amount by pressing "Next: Add Tags"
 7. Choose not to add any tags by pressing "Next: Configure Security Group"
 8. Choose "wiki-network-group" from the existing security groups.
-    * For details on our security group see Security Group Configuration
+    * For details on our security group see [Security Group Configuration](https://github.com/alexlk42/WikiNetwork/wiki/Security-Group-Configuration)
 9. Press "Review and Launch" to get the system launched.
-
