@@ -10,4 +10,4 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 * [Creating an AWS Instance](https://github.com/alexlk42/WikiNetwork/wiki/Creating-an-AWS-Instance)
 * [Security Group Configuration](https://github.com/alexlk42/WikiNetwork/wiki/Security-Group-Configuration)
 * [How to SSH into AWS](https://github.com/alexlk42/WikiNetwork/wiki/How-to-SSH-into-AWS)
-* How to Deploy
+* [How to Deploy](https://github.com/alexlk42/WikiNetwork/wiki/How-to-Deploy)
