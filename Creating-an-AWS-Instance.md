@@ -21,3 +21,5 @@ We will use an AWS EC2 instance to host our application. This page details the p
     * To install NVM, [SSH](https://github.com/alexlk42/WikiNetwork/wiki/How-to-SSH-into-AWS) into the instance and use: ```curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh | bash```
 2. Install Node by using: ```nvm install 9.8.0```
     * If ```nvm``` command is not found then try doing ```source .bashrc```
+3. Populate the instance with out code by simply cloning our repo. Make sure you are in the home directory when you clone! ```git clone https://github.com/alexlk42/WikiNetwork.git```
+4. Lastly, you should ```cd WikiNetwork``` then run ```npm install``` to fully setup the environment.
