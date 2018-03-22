@@ -4,6 +4,10 @@ Here you will find the WikiNetwork project's documentation.
 
 Our project aims to allow users to explore Wikipedia with a visual, interactive graph interface.
 
+## Helpful External Resources
+* [Tutorial: Creating and managing a Node.js server on AWS, part 1](https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171)
+* [Tutorial: Creating and managing a Node.js server on AWS, part 2](https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-2-5fbdea95f8a1)
+
 ## Deployment Documentation
 * [Initial Deployment Notes](https://github.com/alexlk42/WikiNetwork/wiki/Initial-Deployment-Notes)
     * Note: this page details the general process of how we got our initial deployment to work.
