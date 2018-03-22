@@ -1,3 +1,5 @@
+**Note:** this page details the general process of how we got our initial deployment to work. We should not update this page as we iterate on our deployment process. This will serve as a historical record.
+
 Below are the contents of Kristopher's email regarding his steps for getting AWS to work:
 > Here are the links that I followed to get my AWS instance(http://ec2-18-219-18-55.us-east-2.compute.amazonaws.com:3000/) created, and then up and running with node.js :
 
