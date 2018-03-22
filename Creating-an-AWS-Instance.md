@@ -17,7 +17,7 @@ We will use an AWS EC2 instance to host our application. This page details the p
 9. Press "Review and Launch" to get the system launched.
 
 ### Next Steps
-1. It's a good idea to use NVM to manage the Node installation our an instance.
+1. It's a good idea to use NVM to manage the Node installation on our an instance.
     * To install NVM, [SSH](https://github.com/alexlk42/WikiNetwork/wiki/How-to-SSH-into-AWS) into the instance and use: ```curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.32.1/install.sh | bash```
 2. Install Node by using: ```nvm install 9.8.0```
     * If ```nvm``` command is not found then try doing ```source .bashrc```
