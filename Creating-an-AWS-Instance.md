@@ -1,0 +1,18 @@
+**Note:** This is a summarization of the information in https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171
+
+*We will update this document as we iterate on our deployment process to reflect that chosen process.*
+
+We will use an AWS EC2 instance to host our application. This page details the process of creating such an instance via AWS.
+
+### Instance Creation Steps:
+1. Login to AWS account. We are using Alex's account for now.
+2. Go to EC2 and click "Launch Instance"
+3. Choose the Ubuntu (16.04LTS) image by pressing its "Select" button.
+4. Choose "t2.micro" free tier, then press "Next: Configure Instance Details"
+5. Choose default instance config options by pressing "Next: Add Storage"
+6. Choose default storage amount by pressing "Next: Add Tags"
+7. Choose not to add any tags by pressing "Next: Configure Security Group"
+8. Choose "wiki-network-group" from the existing security groups.
+    * For details on our security group see Security Group Configuration
+9. Press "Review and Launch" to get the system launched.
+
