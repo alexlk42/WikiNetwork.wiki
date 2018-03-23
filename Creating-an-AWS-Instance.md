@@ -23,3 +23,7 @@ We will use an AWS EC2 instance to host our application. This page details the p
     * If ```nvm``` command is not found then try doing ```source .bashrc```
 3. Populate the instance with out code by simply cloning our repo. Make sure you are in the home directory when you clone! ```git clone https://github.com/alexlk42/WikiNetwork.git```
 4. Lastly, you should ```cd WikiNetwork``` then run ```npm install``` to fully setup the environment.
+
+### Starting the Node server (information from https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-2-5fbdea95f8a1)
+1. Install PM2: ``npm i -g pm2```
+2. Start the server: ```pm2 start ~/WikiNetwork/index.js```
