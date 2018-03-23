@@ -1,3 +1,6 @@
+In planning our story points, we are estimating that our average working day will be two hours. Thus two hours is the equivalent of one story point.
+
+## Burn-down Chart
 
 ---
 
@@ -24,4 +27,3 @@ Actual Velocity:
 Planned Velocity:
 
 Actual Velocity:
-
