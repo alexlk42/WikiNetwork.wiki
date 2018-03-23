@@ -11,7 +11,7 @@ Actual Velocity:
 
 ---
 
-##  Iteration 2 - April 7th -- April 20th
+##  Iteration 2 - April 7th - April 20th
 
 Planned Velocity:
 
