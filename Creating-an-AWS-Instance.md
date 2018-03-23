@@ -25,5 +25,5 @@ We will use an AWS EC2 instance to host our application. This page details the p
 4. Lastly, you should ```cd WikiNetwork``` then run ```npm install``` to fully setup the environment.
 
 ### Starting the Node server (information from https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-2-5fbdea95f8a1)
-1. Install PM2: ``npm i -g pm2```
+1. Install PM2: ```npm i -g pm2```
 2. Start the server: ```pm2 start ~/WikiNetwork/index.js```
