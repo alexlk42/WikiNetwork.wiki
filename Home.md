@@ -12,6 +12,7 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 * [Tutorial: Creating and managing a Node.js server on AWS, part 1](https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171)
 * [Tutorial: Creating and managing a Node.js server on AWS, part 2](https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-2-5fbdea95f8a1)
 * [PM2 - Quick Start](http://pm2.keymetrics.io/docs/usage/quick-start/)
+* [4 ways for making HTTP(S) requests with Node.js](https://codeburst.io/4-ways-for-making-http-s-requests-with-node-js-c524f999942d)
 
 ## Deployment Documentation
 * [Initial Deployment Notes](https://github.com/alexlk42/WikiNetwork/wiki/Initial-Deployment-Notes)
