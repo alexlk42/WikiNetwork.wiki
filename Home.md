@@ -28,3 +28,6 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 
 ## Design Choices
 * [WikiData Class](https://github.com/alexlk42/WikiNetwork/wiki/WikiData-Class)
+
+## Contributions
+* [Iteration 0](https://github.com/alexlk42/WikiNetwork/wiki/Iteration-0-Contributions)
