@@ -26,4 +26,4 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 * [AWS Instances](https://github.com/alexlk42/WikiNetwork/wiki/AWS-Instances)
 
 ## Design Choices
-* [WikiData Class]()
+* [WikiData Class](https://github.com/alexlk42/WikiNetwork/wiki/WikiData-Class)
