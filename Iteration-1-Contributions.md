@@ -1,0 +1,22 @@
+**User can view a single page as a node** (3 points) - Avery
+* Design nodes/sidebar (1 hr)
+* Create a node class that easily converts Wikipedia data to Wikinode (4 hrs)
+
+**User can visualize graph** (2 points) - Allie
+* Determine design for the graph (1 hr)
+* Figure out algorithm for generating graph (1 hr)
+* Create subroutine that takes several nodes and generates a corresponding graph (2 hrs)
+
+**User can access sidebar for additional options** (1 point) - Kristopher
+* Design sidebar (1 hr)
+* Implement sidebar shell (1 hr)
+
+**Use can clear workspace** (2 points) - Kristopher
+* Create a "clear" button at the top of the page (0.5 hrs)
+* Have the page respond correctly to the clear (1 hr)
+
+**User can search for page to create node** (3 points) - Alex
+* Create a search field at the top of the page (1 hr)
+* Make the program retrieve the necessary information for the Wikinode (2 hrs)
+* Use data to generate graph (0.25 hrs)
+* Design Wikipedia data class for holding and retrieving information from page (2 hrs)
