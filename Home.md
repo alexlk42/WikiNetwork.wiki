@@ -7,6 +7,7 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 ## Iteration Planning
 
 * [Iteration Planning](https://github.com/alexlk42/WikiNetwork/wiki/Iteration-Planning)
+* [Team Coordination](https://github.com/alexlk42/WikiNetwork/wiki/Team-Coordination)
 
 ## Helpful External Resources
 * [Tutorial: Creating and managing a Node.js server on AWS, part 1](https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-1-d67367ac5171)
