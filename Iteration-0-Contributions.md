@@ -12,4 +12,4 @@ Kristopher Neilsen implemented the instance of AWS that will be used for hosting
 Allison Morgan created the Github Wiki and team information page.
 
 # Form
-Alex Killian figured out how to implement a simple form as a Node application
+Alex Killian figured out how to implement a simple form as a Node application.
