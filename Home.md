@@ -4,6 +4,12 @@ Here you will find the WikiNetwork project's documentation.
 
 Our project aims to allow users to explore Wikipedia with a visual, interactive graph interface.
 
+## Contributions
+* [Iteration 0](https://github.com/alexlk42/WikiNetwork/wiki/Iteration-0-Contributions)
+* [Iteration 1]
+* [Iteration 2]
+* [Iteration 3]
+
 ## Iteration Planning
 
 * [Iteration Planning](https://github.com/alexlk42/WikiNetwork/wiki/Iteration-Planning)
@@ -29,6 +35,5 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 
 ## Design Choices
 * [WikiData Class](https://github.com/alexlk42/WikiNetwork/wiki/WikiData-Class)
+* [User Interface](https://github.com/alexlk42/WikiNetwork/wiki/User-Interface)
 
-## Contributions
-* [Iteration 0](https://github.com/alexlk42/WikiNetwork/wiki/Iteration-0-Contributions)
