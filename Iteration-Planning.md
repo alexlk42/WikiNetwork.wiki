@@ -1,6 +1,6 @@
 In planning our story points, we are estimating that our average working day will be two hours. Thus two hours is the equivalent of one story point.
 
-We arrive at our Initial Planned Velocity by summing the story points for the stories that we have planned to complete for the iteration.
+We arrive at our Initial Planned Velocity by summing the story points for the stories that we have planned to complete for the iteration. We also calculated this Initial Planned Velocity by taking number of team members x number of days in iteration and converted to an ACTUAL day with a factor of 0.25(4 x 10 x 0.25). 
 
 We arrive at our Actual Velocity by summing the story points for the stories that we actually completed by the end of the iteration.
 
