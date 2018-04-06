@@ -1,5 +1,9 @@
 In planning our story points, we are estimating that our average working day will be two hours. Thus two hours is the equivalent of one story point.
 
+We arrive at our Initial Planned Velocity by summing the story points for the stories that we have planned to complete for the iteration.
+
+We arrive at our Actual Velocity by summing the story points for the stories that we actually completed by the end of the iteration.
+
 ## Burn-down Chart
 ### Daily burn-down
 ![Daily burn-down chart](https://raw.githubusercontent.com/alexlk42/WikiNetwork/develop/burndown/daily-burndown.png)
@@ -12,7 +16,7 @@ In planning our story points, we are estimating that our average working day wil
 
 Initial Planned Velocity: 11
 
-Actual Velocity:
+Actual Velocity: 9
 
 
 
