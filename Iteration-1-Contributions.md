@@ -2,10 +2,10 @@
 * Design nodes/sidebar (1 hr)
 * Create a node class that easily converts Wikipedia data to Wikinode (4 hrs)
 
-**User can visualize graph** (2 points) - Allie
-* Determine design for the graph (1 hr)
-* Figure out algorithm for generating graph (1 hr)
-* Create subroutine that takes several nodes and generates a corresponding graph (2 hrs)
+**User can visualize graph** (2 points) - Allie (**Real time: 3 hrs, 1.5 points**)
+* Determine design for the graph (1 hr) **2 hr**
+* Figure out algorithm for generating graph (1 hr) **0.5 hr**
+* Create subroutine that takes several nodes and generates a corresponding graph (2 hrs) **0.5 hr**
 
 **User can access sidebar for additional options** (1 point) - Kristopher
 * Design sidebar (1 hr)
