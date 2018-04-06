@@ -33,8 +33,12 @@
 
 **Added [Team Coordination](https://github.com/alexlk42/WikiNetwork/wiki/Team-Coordination) page (consistent with Homework 5, Task 4)** - Alex
 
-**Documentation for deployment information and technologies were are using** - Alex
+**Documentation for deployment information and technologies were are using (consistent with Homework 5, Task 4)** - Alex
 
 **[Documentation about UI Design choices](https://github.com/alexlk42/WikiNetwork/wiki/User-Interface)** - Kristopher
 
-**Overall documentation "About" our project** - Avery
+**Overall documentation "About" our project (consistent with Homework 5, Task 4)** - Avery
+
+**[Documentation about Graph Visualization choices](https://github.com/alexlk42/WikiNetwork/wiki/Force-directed-Graph-Layout)** - Allie
+
+**Iteration 1 Planning Page** - Allie
