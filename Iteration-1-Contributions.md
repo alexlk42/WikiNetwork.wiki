@@ -1,3 +1,9 @@
+**Updating Trello points and labels (consistent with Homework 5, Task 1)** - Alex, Allie, Avery, Kristopher
+
+**Updating Iteration turndown charts** - Avery
+
+**Developing unit tests for the Wikidata and Wikinode Node classes** - Alex, Avery
+
 **User can view a single page as a node** (3 points) - Avery
 * Design nodes/sidebar (1 hr)
 * Create a node class that easily converts Wikipedia data to Wikinode (4 hrs)
@@ -7,8 +13,7 @@
 * Figure out algorithm for generating graph (1 hr) **0.5 hr**
 * Create subroutine that takes several nodes and generates a corresponding graph (2 hrs) **0.5 hr**
 
-
-**User can access sidebar for additional options** (1 point) - Kristopher(**Real time: 5 hrs, 2.5 points**) [Link to GitHub](https://github.com/alexlk42/WikiNetwork/tree/sidebar_ui)
+**User can access sidebar for additional options** (1 point) - Kristopher (**Real time: 5 hrs, 2.5 points**) [Link to GitHub](https://github.com/alexlk42/WikiNetwork/tree/sidebar_ui)
 * Design sidebar (1 hr) **1 hr**
 * Implement sidebar shell (1 hr) **4 hr**
 
