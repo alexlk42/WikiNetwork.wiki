@@ -1,6 +1,6 @@
 ## User Stories
 
-**User can view a single page as a node** (3 points) - Avery 
+**User can view a single page as a node** (3 points) - Avery (**Real time: 6 hrs, 3 points**)
 * Design nodes/sidebar (1 hr)
 * Create a node class that easily converts Wikipedia data to Wikinode (4 hrs)
 
