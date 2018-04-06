@@ -10,6 +10,8 @@
 * Create subroutine that takes several nodes and generates a corresponding graph (2 hrs) **0.5 hr**
 
 **User can access sidebar for additional options** (1 point) - Kristopher (**Real time: 5 hrs, 2.5 points**) [Link to GitHub](https://github.com/alexlk42/WikiNetwork/tree/sidebar_ui)
+
+[[Link to documentation]](https://github.com/alexlk42/WikiNetwork/wiki/User-Interface)
 * Design sidebar (1 hr) **1 hr**
 * Design search field **0.25**
 * Implement sidebar shell (1 hr) **4 hr**
