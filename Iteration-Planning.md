@@ -10,6 +10,9 @@ We arrive at our Actual Velocity by summing the story points for the stories tha
 ---
 ### Iteration burn-down
 ![Iteration burn-down chart](https://raw.githubusercontent.com/alexlk42/WikiNetwork/develop/burndown/iteration-burndown.png)
+
+Iterations predictions:
+1. At our current velocity, we should complete the project in four full iterations.
 ---
 
 ##  Iteration 1 - March 18th - April 6th
