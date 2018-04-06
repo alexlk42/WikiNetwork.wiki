@@ -2,7 +2,7 @@
 
 This page lists the technologies we have chosen to use and what we will be using them for.
 
-### Technologies
+## Technologies
 * **NodeJS:** We will use NodeJS as our main platform for developing our application.
 * **AWS:** We will use AWS for hosting our application.
 * **Express:** We will use this Node module for serving our HTML and handling requests to our web app.
