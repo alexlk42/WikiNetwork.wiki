@@ -32,6 +32,6 @@
 
 **Documentation for deployment information and technologies were are using** - Alex
 
-**[Documentation about UI Design choices]()** - Kristopher
+**[Documentation about UI Design choices](https://github.com/alexlk42/WikiNetwork/wiki/User-Interface)** - Kristopher
 
 **Overall documentation "About" our project** - Avery
