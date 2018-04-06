@@ -7,7 +7,9 @@ We arrive at our Actual Velocity by summing the story points for the stories tha
 ## Burn-down Chart
 ### Daily burn-down
 ![Daily burn-down chart](https://raw.githubusercontent.com/alexlk42/WikiNetwork/develop/burndown/daily-burndown.png)
+
 Note: Day 0 is March 21st, 2018.
+
 ---
 ### Iteration burn-down
 ![Iteration burn-down chart](https://raw.githubusercontent.com/alexlk42/WikiNetwork/develop/burndown/iteration-burndown.png)
