@@ -10,7 +10,7 @@ In planning our story points, we are estimating that our average working day wil
 
 ##  Iteration 1 - March 18th - April 6th
 
-Initial Planned Velocity:
+Initial Planned Velocity: 11
 
 Actual Velocity:
 
