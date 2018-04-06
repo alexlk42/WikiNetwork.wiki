@@ -8,9 +8,9 @@
 * Create subroutine that takes several nodes and generates a corresponding graph (2 hrs) **0.5 hr**
 
 
-**User can access sidebar for additional options** (1 point) - Kristopher
-* Design sidebar (1 hr)
-* Implement sidebar shell (1 hr)
+**User can access sidebar for additional options** (1 point) - Kristopher [Link to GitHub](https://github.com/alexlk42/WikiNetwork/tree/sidebar_ui)
+* Design sidebar (1 hr) **1 hr**
+* Implement sidebar shell (1 hr) **4 hr**
 
 **Use can clear workspace** (2 points) - Kristopher
 * Create a "clear" button at the top of the page (0.5 hrs)
