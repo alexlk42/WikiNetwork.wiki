@@ -1,10 +1,6 @@
-**Updating Trello points and labels (consistent with Homework 5, Task 1)** - Alex, Allie, Avery, Kristopher
+## User Stories
 
-**Updating Iteration turndown charts** - Avery
-
-**Developing unit tests for the Wikidata and Wikinode Node classes** - Alex, Avery
-
-**User can view a single page as a node** (3 points) - Avery
+**User can view a single page as a node** (3 points) - Avery 
 * Design nodes/sidebar (1 hr)
 * Create a node class that easily converts Wikipedia data to Wikinode (4 hrs)
 
@@ -21,6 +17,20 @@
 * Create a "clear" button at the top of the page (0.5 hrs)
 * Have the page respond correctly to the clear (1 hr)
 
-**User can search for page to create node** (3 points) - Alex
+**User can search for page to create node** (3 points) - Alex [[Link to Documentation]](https://github.com/alexlk42/WikiNetwork/wiki/WikiData-Class)
 * Make the program retrieve the necessary information for the Wikinode (2 hrs)
 * Design Wikipedia data class for holding and retrieving information from page (4 hrs)
+
+## Documentation and Miscellaneous
+
+**Updating Trello points and labels (consistent with Homework 5, Task 1)** - Alex, Allie, Avery, Kristopher
+
+**Updating Iteration turndown charts** - Avery
+
+**Developing unit tests for the Wikidata and Wikinode Node classes** - Alex, Avery
+
+**Added [Team Coordination](https://github.com/alexlk42/WikiNetwork/wiki/Team-Coordination) page (consistent with Homework 5, Task 4)** - Alex
+
+**Documentation for deployment information and technologies were are using** - Alex
+
+**Overall documentation "About" our project** - Avery
