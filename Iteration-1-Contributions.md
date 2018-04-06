@@ -12,7 +12,7 @@
 * Design sidebar (1 hr) **1 hr**
 * Implement sidebar shell (1 hr) **4 hr**
 
-**Use can clear workspace** (2 points) - Kristopher
+**Use can clear workspace** (2 points) - Kristopher **Moved to next iteration**
 * Create a "clear" button at the top of the page (0.5 hrs)
 * Have the page respond correctly to the clear (1 hr)
 
