@@ -16,7 +16,7 @@ We arrive at our Actual Velocity by summing the story points for the stories tha
 
 Initial Planned Velocity: 11
 
-Actual Velocity: 9
+Actual Velocity: 10
 
 
 
