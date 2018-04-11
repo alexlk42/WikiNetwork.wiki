@@ -39,3 +39,6 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 * [Technologies](https://github.com/alexlk42/WikiNetwork/wiki/Technologies)
 * [WikiData Class](https://github.com/alexlk42/WikiNetwork/wiki/WikiData-Class)
 * [User Interface](https://github.com/alexlk42/WikiNetwork/wiki/User-Interface)
+
+## Test Cases
+* [WikiData Test Cases]()
