@@ -42,4 +42,4 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 * [WikiNode Class](https://github.com/alexlk42/WikiNetwork/wiki/WikiNode-Class)
 
 ## Test Cases
-* [WikiData Test Cases]()
+* [All Test Cases](https://github.com/alexlk42/WikiNetwork/wiki/All-Test-Cases)
