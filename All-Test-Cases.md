@@ -36,6 +36,7 @@ WikiNode objects represent a Wikipedia node, i.e. a Wikipedia page.
 ### Test Cases: <br>
 wikiNode <br>
 ✓ should construct a node with a given title, 0 branches, and empty attributes <br>
+✓ should find its url <br>
 ✓ should be able to have its branch number changed <br>
 ✓ should find links when branches is set to non-0 <br>
 ✓ should be able to have its category number changed <br>
