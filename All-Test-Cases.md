@@ -24,6 +24,7 @@ wikiData <br>
 ✓ should return 5 categories <br>
 ✓ should return 50 categories <br>
 ✓ should return the correct description for the CS page <br>
+✓ should return the correct URL for the CS page <br>
 
 ## wikiNode Module
 
