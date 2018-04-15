@@ -3,7 +3,18 @@
 We use Mocha/Chai for creating our unit tests. You can invoke them all with ```npm test``` from the project's directory in a terminal window. Many of these tests require an internet connection as the tests fetch some data from Wikipedia. Below, the unit tests will be listed grouped by the Node module they belong to. A check mark next to the test case means it's passing.
 
 ### Test Passing of Total: <br>
-24 passing out of 24 total.
+27 passing out of 27 total.
+
+## createGraph Module
+
+This is a helper module that can generate a D3 compatible JSON graph.
+
+### Unit Tests Location: <br>
+```test/createGraph-test.js```
+
+### Test Cases: <br>
+createGraph <br>
+✓ should create an appropriate JSON file <br>
 
 ## wikiData Module
 
