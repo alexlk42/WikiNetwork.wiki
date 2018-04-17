@@ -41,6 +41,7 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 * [User Interface](https://github.com/alexlk42/WikiNetwork/wiki/User-Interface)
 * [WikiNode Class](https://github.com/alexlk42/WikiNetwork/wiki/WikiNode-Class)
 * [createGraph.js](https://github.com/alexlk42/WikiNetwork/wiki/createGraph.js)
+* [Async/await/promises Refactor Report]()
 
 ## Test Cases
 * [All Test Cases](https://github.com/alexlk42/WikiNetwork/wiki/All-Test-Cases)
