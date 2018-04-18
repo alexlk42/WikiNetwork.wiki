@@ -1,4 +1,20 @@
-S12: User can reposition the nodes (1 point)
+**S7: User can limit breadth of out-going links via a filter** (2 points)
+- T7.1: Choose which filter to use (0.5 hrs)
+- T7.2: Add filter button (0.5 hrs)
+- T7.3: Implement filter (1 hr)
 
-T12.1: Allow the nodes to be dragged with mouse input (1 hrs)
-T12.2: Have the graph respond when a node is dragged (0.0 hrs)
+**S8: User can access Wikipedia page through sidebar** (3 point)
+- T8.1: Add hyperlinks (1 hr)
+- T8.2: Add ability to fetch full URL from Media wiki (2hr)
+
+**S10: User can increase the number of hops away from the center node** (2 points)
+- T10.1: Create a drop-down (?) menu for selecting the number of hops (0.5 hrs)
+- T10.2: Have the graph respond appropriately when a new number of hops is chosen (1 hr)
+
+**S12: User can reposition the nodes** (1 point)
+- T12.1: Allow the nodes to be dragged with mouse input (1 hrs)
+- T12.2: Have the graph respond when a node is dragged (0.0 hrs)
+
+**S13: User can view Wikipedia page meta data** (1 point)
+- T13.1: Make list view in sidebar (1 hr)
+- T13.2: Retrieving meta data (1 hr)
