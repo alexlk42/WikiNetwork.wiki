@@ -1,3 +1,5 @@
+## User Stories
+
 **S7: User can limit breadth of out-going links via a filter** (2 points) - Avery
 - T7.1: Choose which filter to use (0.5 hrs)
 - T7.2: Add filter button (0.5 hrs)
@@ -23,3 +25,5 @@
 - T14.1: Add a "delete" button to the nodes or sidebar (0.5 hrs)
 - T14.2: Have the graph respond when the node is deleted (2 hrs)
 - T14.3: Implement functionality for when the deleted node is a center node (2 hrs)
+
+## Documentation & Miscellaneous
