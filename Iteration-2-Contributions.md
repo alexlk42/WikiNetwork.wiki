@@ -22,3 +22,4 @@
 **S14: User can remove a node** (3 points) - Kristopher
 - T14.1: Add a "delete" button to the nodes or sidebar (0.5 hrs)
 - T14.2: Have the graph respond when the node is deleted (2 hrs)
+- T14.3: Implement functionality for when the deleted node is a center node (2 hrs)
