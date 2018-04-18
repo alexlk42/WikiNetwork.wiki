@@ -9,7 +9,7 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 ## Contributions
 * [Iteration 0](https://github.com/alexlk42/WikiNetwork/wiki/Iteration-0-Contributions)
 * [Iteration 1](https://github.com/alexlk42/WikiNetwork/wiki/Iteration-1-Contributions)
-* [Iteration 2]()
+* [Iteration 2](https://github.com/alexlk42/WikiNetwork/wiki/Iteration-2)
 * [Iteration 3]()
 
 ## Iteration Planning
