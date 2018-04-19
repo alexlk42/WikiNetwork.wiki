@@ -15,7 +15,8 @@ Note: Day 0 is March 21st, 2018.
 ![Iteration burn-down chart](https://raw.githubusercontent.com/alexlk42/WikiNetwork/develop/burndown/iteration-burndown.png)
 
 Iterations predictions:
-1. At our current velocity, we should complete the project in four full iterations.
+1. With the velocity given by Iteration 1, we predicted the project would be completed in four full iterations.
+2. With the velocity given by Iteration 2, we predict the project will be completed in five full iterations.
 ---
 
 ##  Iteration 1 - March 18th - April 6th
