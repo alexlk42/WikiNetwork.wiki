@@ -33,7 +33,7 @@ Actual Velocity: 10
 
 Planned Velocity: 10
 
-Actual Velocity: 12
+Actual Velocity: 12 (note that our actual velocity is higher than what is displayed on the burndown chart because some completed user stories were updated with higher point values to reflect more required work)
 
 ---
 
