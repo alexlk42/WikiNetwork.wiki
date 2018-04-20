@@ -33,12 +33,12 @@ Actual Velocity: 10
 
 Planned Velocity: 10
 
-Actual Velocity:
+Actual Velocity: 12
 
 ---
 
-##  Iteration 3 - April 21st - May 4th?
+##  Iteration 3 - April 21st - May 4th
 
-Planned Velocity:
+Planned Velocity: 12
 
 Actual Velocity:
