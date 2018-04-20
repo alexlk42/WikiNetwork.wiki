@@ -16,7 +16,7 @@ Note: Day 0 is March 21st, 2018.
 
 Iterations predictions:
 1. With the velocity given by Iteration 1, we predicted the project would be completed in four full iterations.
-2. With the velocity given by Iteration 2, we predict the project will be completed in five full iterations.
+2. With the velocity given by Iteration 2, we predict the project will be completed in four full iterations.
 ---
 
 ##  Iteration 1 - March 18th - April 6th
