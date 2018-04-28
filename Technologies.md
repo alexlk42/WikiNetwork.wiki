@@ -7,7 +7,7 @@ This page lists the technologies we have chosen to use and what we will be using
 * **AWS:** We will use AWS for hosting our application.
 * **Express:** We will use this Node module for serving our HTML and handling requests to our web app.
 * **Mocha/Chai:** We will use these Node modules for writing our unit tests.
-* **PM2:** We will use this Node module for more easily starting up and shutting down our Node server. This can also start up the Node server after an AWS restart.
+* **PM2:** We will use this Node module for more easily starting up and shutting down our Node server. This can also start up the Node server after an AWS restart. Another important thing it can do for us is restart our application if it crashes. In general, it's a bad idea to run a Node app from the node command directly because if it goes down, you have to manually bring it back up.
 * **D3:** We will use this Javascript library to implement our data visualization.
 * **HTML/CSS:** We will use straightforward HTML/CSS to implement our application's front-end, which will be served by Express.
 * **MediaWiki:** We will use MediaWiki to talk to Wikipedia. MediaWiki is the RESTful API Wikipedia and other wiki sites use.
