@@ -1,6 +1,8 @@
 
 **Note:** This class had a major refactor so that it now returns Promises and does not use callbacks. callAPI() is the only method that uses a callback in this class, and it should stay that way. If JS classes supported private, callAPI() would probably be private.
 
+**Note:** This class had a minor refactor involving the Promises it returns. The Promises now will call their reject() function if there is an error. We use try/catch to detect any errors and then call reject(err) in the catch. This is an effort to reduce the number of uncaught exceptions. WikiNode can catch these rejects and report them to the console.
+
 ## Overview of this Class
 
 An important design choice we have made is to create a class called WikiData that will interface with the MediaWiki API (that's the API Wikipedia uses). This class will be a collection of static methods that make https GET calls to the MediaWiki API and provide an asynchronous means of handling the output from the API.
