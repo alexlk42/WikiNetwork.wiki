@@ -5,7 +5,7 @@ We use Mocha/Chai for creating our unit tests. You can invoke them all with ```n
 **NOTE:** most unit tests were changed so that they work with async/await/promises. Backend code was refactored to move away from callbacks and now uses async/await/promises. All tests that needed to be updated to work with this refactor have been.
 
 ### Test Passing of Total: <br>
-27 passing out of 27 total.
+30 passing out of 30 total.
 
 ## createGraph Module
 
@@ -28,6 +28,9 @@ WikiData is the class that gets data from the MediaWiki API. It's unit tests mak
 ### Test Cases: <br>
 wikiData <br>
  ✓ should run callback when call returns <br>
+ ✓ should run error callback when call errors <br>
+ ✓ should refuse to make call to nowhere <br>
+ ✓ should refuse to make call with no callback <br>
  ✓ should return 0 links <br>
  ✓ should return 1 link <br>
  ✓ should return 5 links <br>
