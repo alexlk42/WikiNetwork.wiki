@@ -9,7 +9,7 @@ Our project aims to allow users to explore Wikipedia with a visual, interactive 
 
 ## Presentation Materials
 [Presentation Outline](https://github.com/alexlk42/WikiNetwork/wiki/Presentation-Outline) <br>
-[Project Script](https://github.com/alexlk42/WikiNetwork/wiki/Project-Script)
+[Project Script](https://github.com/alexlk42/WikiNetwork/wiki/Project-Script) <br>
 [Slides]()
 
 ## Contributions
