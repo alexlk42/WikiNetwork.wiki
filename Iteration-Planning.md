@@ -41,4 +41,4 @@ Actual Velocity: 12 (note that our actual velocity is higher than what is displa
 
 Planned Velocity: 12
 
-Actual Velocity:
+Actual Velocity: 9
