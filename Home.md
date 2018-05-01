@@ -5,7 +5,7 @@ Here you will find the WikiNetwork project's documentation.
 Our project aims to allow users to explore Wikipedia with a visual, interactive graph interface.
 
 [About](https://github.com/alexlk42/WikiNetwork/wiki/About) <br>
-[Progress Summary](https://github.com/alexlk42/WikiNetwork/wiki/Progress-Summary)
+[Progress Summary](https://github.com/alexlk42/WikiNetwork/wiki/Progress-Summary) <br>
 [Presentation Outline](https://github.com/alexlk42/WikiNetwork/wiki/Presentation-Outline)
 
 ## Contributions
