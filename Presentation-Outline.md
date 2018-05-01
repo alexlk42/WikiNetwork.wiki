@@ -5,6 +5,6 @@
 2. Challenge <br>
     Early planning (figuring out one story starts and the next ends)
 
-3. Demo video <br> (3 mins)
+3. Demo video (3 mins)<br>
     Searching (setting branches, setting hops) <br>
     Selecting a node and interacting with sidebar (all meta data, wiki link, nodes) <br>
